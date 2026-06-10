@@ -1,0 +1,14 @@
+# Terraform/prometheus.yml
+# Configuración de Prometheus para monitorear la API UniversidadIA
+
+global:
+  scrape_interval: 5s       # Recolecta métricas cada 5 segundos
+  evaluation_interval: 5s   # Evalúa reglas cada 5 segundos
+
+scrape_configs:
+  - job_name: 'universidad-api'
+    static_configs:
+      - targets:
+          - 'host.docker.internal:5051'   # Puerto HTTP de la API en desarrollo
+    metrics_path: '/metrics'
+    scheme: http

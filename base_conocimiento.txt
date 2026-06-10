@@ -1,0 +1,59 @@
+UNIVERSIDAD ANDINA DEL CUSCO
+ESCUELA PROFESIONAL DE INGENIERÍA DE SISTEMAS
+BASE DE CONOCIMIENTO INSTITUCIONAL - SEMESTRE 2026-1
+======================================================
+
+CURSOS OFRECIDOS:
+- Plataformas para el Desarrollo de Aplicaciones (VIII Ciclo) - Docente: Mtro. Ing. Luis Alvaro Monzón Condori - Lunes 08:00 AM - LAB-01 - 4 créditos
+- Arquitectura Orientada a Servicios (VII Ciclo) - Docente: Ing. Ana Torres - Martes 10:00 AM - LAB-02 - 3 créditos
+- Desarrollo de Software I (IV Ciclo) - Docente: Ing. Carlos Mendoza - Miércoles 08:00 AM - LAB-03 - 4 créditos
+- Desarrollo de Software II (V Ciclo) - Docente: Ing. Rosa Quispe - Jueves 14:00 PM - LAB-01 - 4 créditos
+- Base de Datos Avanzado (VI Ciclo) - Docente: Ing. Miguel Flores - Viernes 16:00 PM - LAB-02 - 3 créditos
+
+HORARIOS DE ATENCIÓN:
+- Secretaría Académica: Lunes a Viernes de 08:00 AM a 06:00 PM
+- Biblioteca Central: Lunes a Sábado de 07:00 AM a 08:00 PM
+- Coordinación de la Escuela de Sistemas: Lunes a Viernes de 09:00 AM a 05:00 PM
+- Soporte Técnico TI: Lunes a Viernes de 08:00 AM a 04:00 PM
+
+PROCESO DE MATRÍCULA:
+- Las matrículas son realizadas de forma virtual a través del portal estudiantil: https://portal.uandina.edu.pe
+- El periodo de matrícula ordinaria es del 01 al 15 de marzo de 2026.
+- Las matrículas extemporáneas tienen un costo adicional del 10%.
+- Los pagos pueden realizarse mediante transferencia bancaria al BCP o tarjeta de débito/crédito.
+- Requisito: estar al día en los pagos de pensión de enseñanza.
+- Para dudas sobre matrícula comunicarse a: matricula@uandina.edu.pe
+
+BIBLIOTECA:
+- La biblioteca cuenta con más de 50,000 títulos en físico y acceso a bases de datos digitales (Scopus, EBSCO, ProQuest).
+- Préstamo de libros: hasta 3 títulos por 7 días renovables.
+- Acceso a sala de lectura virtual: https://biblioteca.uandina.edu.pe
+- Carné de biblioteca: se tramita en la Biblioteca Central con DNI y foto.
+- Multa por retraso: S/. 0.50 por libro por día.
+
+REGLAMENTOS:
+- Reglamento de Estudios: El estudiante debe aprobar el 70% de los cursos del ciclo para regularizar su matrícula.
+- Nota mínima aprobatoria: 11 (en escala vigesimal).
+- Asistencia mínima obligatoria: 70% por curso. La falta de asistencia puede generar inhabilitación.
+- El retiro de cursos se puede realizar hasta la 4ta semana de inicio de clases.
+- Los estudiantes con deuda no pueden acceder al portal académico ni realizar matrícula.
+- Para subsanaciones y aplazados comunicarse con la coordinación académica.
+
+PENSIONES Y PAGOS:
+- Pensión mensual: varía según el ciclo y modalidad. Consultar en caja o en el portal.
+- Fraccionamiento de deuda: hasta 3 cuotas sin intereses previa solicitud.
+- Caja: Lunes a Viernes de 08:00 AM a 05:00 PM.
+- Cuenta BCP: 193-XXXXXXXX (verificar número en secretaría).
+
+INFORMACIÓN DE CONTACTO:
+- Correo institucional Sistemas: sistemas@uandina.edu.pe
+- Teléfono central: (084) 605-000
+- Dirección: Urb. Ingeniería s/n, Cusco - Perú
+- Portal web: https://www.uandina.edu.pe
+- Facebook oficial: /UniversidadAndinaCusco
+
+SERVICIOS AL ESTUDIANTE:
+- Tutoría académica: disponible con cita previa los miércoles de 10:00 AM a 12:00 PM.
+- Bienestar universitario: psicología, enfermería y orientación vocacional.
+- Bolsa de trabajo: empleos y prácticas en https://portal.uandina.edu.pe/bolsatrabajo
+- Actividades extracurriculares: deportes, talleres culturales y grupos de investigación.
